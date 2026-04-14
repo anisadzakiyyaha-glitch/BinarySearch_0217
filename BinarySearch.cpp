@@ -17,3 +17,10 @@ void input()
         else
             cout << "\n [!] Jumlah elemen tidak boleh lebih dari 10.\n";
     }
+
+    for (int i = 0; i < nPanjang; i++)
+    {
+        cout << "Data ke-" << (i + 1) << " = ";
+        cin >> element[i];
+    }
+}
